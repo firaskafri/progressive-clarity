@@ -16,6 +16,6 @@
     "verify": "pnpm check:page && pnpm check:social && pnpm check:agents && pnpm test"
   },
   "devDependencies": {
-    "sharp": "^0.35.3"
+    "sharp": "^0.35.5"
   }
 }
