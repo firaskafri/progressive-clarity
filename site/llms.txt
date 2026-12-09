@@ -1,0 +1,24 @@
+# Progressive Clarity
+
+> A free, open-source skill for AI assistants: answer first, add useful depth, and keep follow-ups natural.
+
+Canonical page: https://firaskafri.com/progressive-clarity/
+Protocol 0.5; download package 0.5.1. The download ledger records this package as published.
+
+The skill is advisory. It cannot guarantee activation, accuracy, or consistency across chats. Written examples are not live model output or benchmark evidence. Directory listings update separately from downloadable packages; host access depends on the account.
+
+## Product and installation
+
+- [Product page in Markdown](https://firaskafri.com/progressive-clarity/index.md): Full public copy, examples, installation steps, and limitations; generated from the HTML.
+- [Download ledger](https://firaskafri.com/progressive-clarity/downloads/artifacts-v2.json): Versions, immutable archive URLs, SHA-256 hashes, byte sizes, licenses, and release status.
+
+## Versioned source
+
+- [Runtime skill](https://raw.githubusercontent.com/firaskafri/progressive-clarity/3e6eb8f1b85e33c4c7386d55584f2666ade9836c/skills/progressive-clarity/SKILL.md): Instruction text for the published download revision.
+- [Specification](https://raw.githubusercontent.com/firaskafri/progressive-clarity/3e6eb8f1b85e33c4c7386d55584f2666ade9836c/SPEC.md): Protocol semantics and precedence.
+
+## Optional
+
+- [Privacy](https://firaskafri.com/progressive-clarity/privacy/): Data boundary.
+- [Terms](https://firaskafri.com/progressive-clarity/terms/): Advisory behavior and licensing.
+- [Source repository](https://github.com/firaskafri/progressive-clarity): Current development; may differ from the published download.

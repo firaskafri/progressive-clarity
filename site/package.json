@@ -1,0 +1,21 @@
+{
+  "name": "@firaskafri/progressive-clarity-page",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.4",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "render:social": "node scripts/render-social-card.mjs",
+    "check:social": "node scripts/render-social-card.mjs --check",
+    "check:page": "node scripts/verify_page.cjs",
+    "generate:agents": "python3 scripts/generate_agent_resources.py",
+    "check:agents": "python3 scripts/generate_agent_resources.py --check && node scripts/verify_seo.cjs && python3 -m unittest discover -s scripts -p 'test_agent_resources.py'",
+    "test": "node --test scripts/test_copy.cjs",
+    "verify": "pnpm check:page && pnpm check:social && pnpm check:agents && pnpm test"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.3"
+  }
+}

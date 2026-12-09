@@ -45,6 +45,18 @@ cp -R skills/progressive-clarity "/path/to/project/.claude/skills/"
 Invoke `/progressive-clarity`. For Cursor, packaged uploads, and the optional
 Python wrapper, see [Installation](docs/installation.md).
 
+## Website
+
+The public Progressive Clarity website is owned in [`site/`](site/). Its
+source, verification scripts, and published download inventory move with this
+repository instead of being copied from a historical monorepo revision.
+
+```sh
+cd site
+corepack pnpm install --frozen-lockfile
+corepack pnpm verify
+```
+
 ## Principles
 
 - **Use proportionate structure.** Simple facts, ordinary exploration, and compact

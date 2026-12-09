@@ -1,0 +1,1424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Progressive Clarity — An answer-first AI skill</title>
+    <meta
+      name="description"
+      content="A free, open-source skill for AI assistants. Put the answer and important caveats first, add useful depth, and keep follow-ups natural."
+    />
+    <meta name="author" content="Firas Kafri" />
+    <meta
+      name="robots"
+      content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+    />
+    <meta name="theme-color" content="#f7f7f2" />
+    <link
+      rel="icon"
+      href="/progressive-clarity/favicon.svg"
+      type="image/svg+xml"
+    />
+    <link rel="canonical" href="https://firaskafri.com/progressive-clarity/" />
+    <link
+      rel="alternate"
+      type="text/markdown"
+      href="https://firaskafri.com/progressive-clarity/index.md"
+      title="Progressive Clarity in Markdown"
+    />
+    <link
+      rel="describedby"
+      type="text/plain"
+      href="https://firaskafri.com/progressive-clarity/llms.txt"
+      title="Agent resource index"
+    />
+    <link
+      rel="alternate"
+      type="application/json"
+      href="https://firaskafri.com/progressive-clarity/downloads/artifacts-v2.json"
+      title="Versioned download ledger"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Progressive Clarity" />
+    <meta
+      property="og:title"
+      content="Progressive Clarity — Answer first. Depth when it helps."
+    />
+    <meta
+      property="og:description"
+      content="A free, open-source skill for better AI answers. Keep important caveats in view, add useful depth, and keep follow-ups natural."
+    />
+    <meta
+      property="og:url"
+      content="https://firaskafri.com/progressive-clarity/"
+    />
+    <meta
+      property="og:image"
+      content="https://firaskafri.com/social/progressive-clarity.png?v=answer-first-20261022"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://firaskafri.com/social/progressive-clarity.png?v=answer-first-20261022"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Progressive Clarity — Answer first. Depth when it helps. A free, open-source skill for AI assistants, illustrated with answer, context, and depth layers."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Progressive Clarity — Answer first. Depth when it helps."
+    />
+    <meta
+      name="twitter:description"
+      content="A free, open-source skill for better AI answers. Keep important caveats in view, add useful depth, and keep follow-ups natural."
+    />
+    <meta
+      name="twitter:image"
+      content="https://firaskafri.com/social/progressive-clarity.png?v=answer-first-20261022"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Progressive Clarity — Answer first. Depth when it helps. A free, open-source skill for AI assistants, illustrated with answer, context, and depth layers."
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://firaskafri.com/#person",
+            "name": "Firas Kafri",
+            "url": "https://firaskafri.com/about/",
+            "sameAs": [
+              "https://github.com/firaskafri",
+              "https://linkedin.com/in/alkafri"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://firaskafri.com/#website",
+            "name": "Firas Kafri",
+            "url": "https://firaskafri.com/",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "CreativeWork",
+            "@id": "https://firaskafri.com/progressive-clarity/#project",
+            "name": "Progressive Clarity",
+            "description": "A free, open-source skill that helps AI assistants put the answer first, keep important caveats in view, and add depth when it helps.",
+            "url": "https://firaskafri.com/progressive-clarity/",
+            "inLanguage": "en",
+            "version": "0.5",
+            "datePublished": "2026-09-17",
+            "dateModified": "2026-10-22",
+            "isAccessibleForFree": true,
+            "mainEntityOfPage": {
+              "@id": "https://firaskafri.com/progressive-clarity/#webpage"
+            },
+            "subjectOf": {
+              "@type": "DigitalDocument",
+              "url": "https://firaskafri.com/progressive-clarity/index.md",
+              "encodingFormat": "text/markdown",
+              "name": "Progressive Clarity product page in Markdown"
+            },
+            "creator": {
+              "@id": "https://firaskafri.com/#person"
+            },
+            "isPartOf": {
+              "@id": "https://firaskafri.com/#website"
+            },
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "encoding": [
+              {
+                "@type": "MediaObject",
+                "name": "ChatGPT package 0.5.1",
+                "contentUrl": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.5.1.zip",
+                "encodingFormat": "application/zip",
+                "contentSize": "27,081 bytes",
+                "sha256": "80f3058d32523a94f72c47a4539a72d4e158c65c234cf3a96c1f553260d3d4c4",
+                "license": "https://www.apache.org/licenses/LICENSE-2.0"
+              },
+              {
+                "@type": "MediaObject",
+                "name": "Claude.ai Skill 0.5.1",
+                "contentUrl": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.5.1.zip",
+                "encodingFormat": "application/zip",
+                "contentSize": "24,361 bytes",
+                "sha256": "9c8fbbbec49abde4caa5e23ed768174e173bdab46e69b2fbbb8d4174d88aefed",
+                "license": "https://www.apache.org/licenses/LICENSE-2.0"
+              },
+              {
+                "@type": "MediaObject",
+                "name": "Claude Code plugin 0.5.1",
+                "contentUrl": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.5.1.zip",
+                "encodingFormat": "application/zip",
+                "contentSize": "25,493 bytes",
+                "sha256": "3a4efcfc7bb10f8e51856c9ebf97c7cb07f05816bc0f028ccb96fed911576514",
+                "license": "https://www.apache.org/licenses/LICENSE-2.0"
+              },
+              {
+                "@type": "MediaObject",
+                "name": "Cursor Agent Skill 0.5.1",
+                "contentUrl": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.5.1.zip",
+                "encodingFormat": "application/zip",
+                "contentSize": "24,738 bytes",
+                "sha256": "61ab659abd9d10070b613ca2f4162fd6458e093ea94a3f0d499f2a7d806ad28b",
+                "license": "https://www.apache.org/licenses/LICENSE-2.0"
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://firaskafri.com/progressive-clarity/#webpage",
+            "url": "https://firaskafri.com/progressive-clarity/",
+            "name": "Progressive Clarity — An answer-first AI skill",
+            "description": "A free, open-source skill for AI assistants. Put the answer and important caveats first, add useful depth, and keep follow-ups natural.",
+            "dateModified": "2026-10-22",
+            "breadcrumb": {
+              "@id": "https://firaskafri.com/progressive-clarity/#breadcrumb"
+            },
+            "inLanguage": "en",
+            "isPartOf": {
+              "@id": "https://firaskafri.com/#website"
+            },
+            "mainEntity": {
+              "@id": "https://firaskafri.com/progressive-clarity/#project"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://firaskafri.com/social/progressive-clarity.png?v=answer-first-20261022",
+              "width": 1200,
+              "height": 630
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://firaskafri.com/progressive-clarity/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Firas Kafri",
+                "item": "https://firaskafri.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Progressive Clarity",
+                "item": "https://firaskafri.com/progressive-clarity/"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400..600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./demo.js" defer></script>
+    <script src="./copy.js" defer></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a
+          class="project-brand"
+          href="/progressive-clarity/"
+          aria-label="Progressive Clarity home"
+        >
+          <span class="identity-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <strong>Progressive Clarity</strong>
+        </a>
+        <nav class="site-nav" aria-label="Page navigation">
+          <a href="#demo">See it work</a>
+          <a href="#install">Install</a>
+          <a href="#examples">Examples</a>
+          <a
+            class="source-link"
+            href="https://github.com/firaskafri/progressive-clarity"
+          >
+            GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="section-kicker">A skill for AI assistants</p>
+          <h1 id="hero-title">
+            The answer first.<br />Not the long way around.
+          </h1>
+          <p class="hero-tagline">
+            <span>Depth when it helps.</span>
+          </p>
+          <p class="hero-lede">
+            Progressive Clarity guides your assistant to lead with the answer,
+            keep important caveats beside it, and add detail that earns its
+            place. Follow-ups stay focused—not another essay.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#demo">
+              See it work <span aria-hidden="true">↓</span>
+            </a>
+            <a class="button button-secondary" href="#install">
+              Choose your app <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+          <p class="hero-proof">
+            Free &amp; open source · No separate account · Your existing AI app
+          </p>
+        </div>
+
+        <aside
+          class="hero-visual"
+          aria-label="An example of answer-first writing"
+        >
+          <div class="answer-preview">
+            <div class="preview-topline">
+              <span class="preview-dot" aria-hidden="true"></span> Progressive
+              Clarity <span>Written example</span>
+            </div>
+            <p class="preview-question">Can we enable the new index?</p>
+            <p class="preview-label">The answer, with its boundary</p>
+            <p class="preview-answer">
+              <strong>Enable it in staging only.</strong> Validation and
+              rollback checks passed; production has not been approved.
+            </p>
+            <div class="preview-annotation">
+              <span aria-hidden="true">↳</span> The caveat belongs beside the
+              recommendation.
+            </div>
+            <div class="preview-followup">
+              <p class="preview-question">And production?</p>
+              <p>Not yet. Production approval is still required.</p>
+            </div>
+          </div>
+          <p class="preview-caption">
+            A complete answer can be short. So can the next one.
+          </p>
+        </aside>
+      </section>
+
+      <section
+        class="section comparison-section shell"
+        id="difference"
+        aria-labelledby="difference-title"
+      >
+        <div class="section-intro">
+          <p class="section-kicker">The practical difference</p>
+          <h2 id="difference-title">Don’t bury what changes the answer.</h2>
+          <p>
+            Same facts. Different order. Someone who stops reading early should
+            still get the important boundary.
+          </p>
+        </div>
+        <div class="comparison-grid">
+          <article class="comparison-card comparison-before">
+            <h3>A buried qualification</h3>
+            <p>
+              “Yes, enable it. The checks passed, and rollback is available. …
+              <mark
+                >This applies only to staging; production is not approved.</mark
+              >”
+            </p>
+            <p class="comparison-caption">
+              The opening says yes. The boundary arrives later.
+            </p>
+          </article>
+          <article class="comparison-card comparison-after">
+            <h3>Answer first, scope included</h3>
+            <p>
+              “<mark>Enable it in staging only.</mark> Validation and rollback
+              checks passed; production has not been approved.”
+            </p>
+            <p class="comparison-caption">
+              The recommendation and its limit travel together.
+            </p>
+          </article>
+        </div>
+        <p class="comparison-note">
+          Illustrative writing comparison—not a model benchmark or a claim that
+          every unconfigured assistant responds this way.
+        </p>
+      </section>
+
+      <section
+        class="section demo-section"
+        id="demo"
+        aria-labelledby="demo-title"
+      >
+        <div class="shell">
+          <div class="section-intro">
+            <p class="section-kicker">See it work</p>
+            <h2 id="demo-title">
+              One conversation.<br />The right amount of detail.
+            </h2>
+            <p>
+              A quick answer. A plan with useful depth. A focused follow-up. The
+              format changes with the question—not just the topic.
+            </p>
+          </div>
+
+          <div class="perspective-demo" data-perspective-demo>
+            <p class="perspective-prompt" id="perspective-prompt">
+              Pick an example
+            </p>
+            <nav
+              class="perspective-switcher"
+              data-perspective-tabs
+              aria-labelledby="perspective-prompt"
+            >
+              <a
+                class="perspective-option"
+                id="perspective-tab-everyday"
+                data-perspective-tab
+                href="#perspective-everyday"
+              >
+                <strong>Everyday</strong>
+                <small>Photo backups</small>
+              </a>
+              <a
+                class="perspective-option"
+                id="perspective-tab-developer"
+                data-perspective-tab
+                href="#perspective-developer"
+              >
+                <strong>Developer</strong>
+                <small>Payment systems</small>
+              </a>
+              <a
+                class="perspective-option"
+                id="perspective-tab-crypto-broker"
+                data-perspective-tab
+                href="#perspective-crypto-broker"
+              >
+                <strong>Trading</strong>
+                <small>Execution risk</small>
+              </a>
+            </nav>
+
+            <section
+              class="perspective-panel"
+              id="perspective-everyday"
+              aria-labelledby="perspective-heading-everyday"
+            >
+              <header class="perspective-panel-header">
+                <p>Everyday</p>
+                <h3 id="perspective-heading-everyday">
+                  Keeping your family photos safe
+                </h3>
+              </header>
+              <ol
+                class="conversation"
+                aria-label="Everyday Focused, Full, Focused example"
+              >
+                <li class="conversation-turn" data-format="focused">
+                  <div class="turn-meta">
+                    <span class="turn-number">01</span>
+                    <span class="format-badge">Focused</span>
+                    <span class="turn-trigger">Quick question</span>
+                  </div>
+                  <div class="message message-user">
+                    <span>You</span>
+                    <p>Is cloud photo sync the same as a backup?</p>
+                  </div>
+                  <div class="message message-assistant">
+                    <span>Assistant</span>
+                    <p>
+                      Not necessarily. Sync keeps one library matched across
+                      devices, so deletions and unwanted changes can spread. A
+                      backup is a separate copy you can restore.
+                    </p>
+                  </div>
+                </li>
+
+                <li
+                  class="conversation-turn conversation-turn-full"
+                  data-format="full"
+                >
+                  <div class="turn-meta">
+                    <span class="turn-number">02</span>
+                    <span class="format-badge">Full</span>
+                    <span class="turn-trigger">More to consider</span>
+                  </div>
+                  <div class="message message-user">
+                    <span>You</span>
+                    <p>
+                      My cloud library holds years of family photos. Should it
+                      be the only copy? Recommend a backup setup I can rely on.
+                    </p>
+                  </div>
+                  <div class="message message-assistant full-response">
+                    <span>Assistant</span>
+                    <section>
+                      <h4>At a glance</h4>
+                      <p>
+                        No. Keep at least one independent backup that survives
+                        accidental deletion, account lockout, or failure of the
+                        synced library.
+                      </p>
+                    </section>
+                    <section>
+                      <h4>In context</h4>
+                      <p>
+                        Sync helps when a device is lost, but it is designed to
+                        mirror changes—not preserve every past state. Deleting
+                        the wrong folder or losing account access can remove the
+                        recovery path you thought you had.
+                      </p>
+                    </section>
+                    <section>
+                      <h4>At depth</h4>
+                      <p>
+                        Keep the live library plus a local backup and a second
+                        off-site or versioned copy. Automate both, protect
+                        recovery credentials, and test restoring a few photos
+                        before trusting the setup.
+                      </p>
+                    </section>
+                  </div>
+                </li>
+
+                <li class="conversation-turn" data-format="focused">
+                  <div class="turn-meta">
+                    <span class="turn-number">03</span>
+                    <span class="format-badge">Focused</span>
+                    <span class="turn-trigger">Follow-up</span>
+                  </div>
+                  <div class="message message-user">
+                    <span>You</span>
+                    <p>
+                      My library is 280 GB and grows by 3 GB a month. What
+                      capacity covers three years plus 25% headroom?
+                    </p>
+                  </div>
+                  <div class="message message-assistant">
+                    <span>Assistant</span>
+                    <p>
+                      You need about 485 GB of usable space:
+                      <code>(280 + 3 × 36) × 1.25</code>. A 1 TB drive is the
+                      practical choice once formatting, version history, and
+                      continued growth are included.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </section>
+
+            <section
+              class="perspective-panel"
+              id="perspective-developer"
+              aria-labelledby="perspective-heading-developer"
+            >
+              <header class="perspective-panel-header">
+                <p>Developer</p>
+                <h3 id="perspective-heading-developer">
+                  Keeping payment records reliable
+                </h3>
+              </header>
+              <ol
+                class="conversation"
+                aria-label="Developer Focused, Full, Focused example"
+              >
+                <li class="conversation-turn" data-format="focused">
+                  <div class="turn-meta">
+                    <span class="turn-number">01</span>
+                    <span class="format-badge">Focused</span>
+                    <span class="turn-trigger">Quick question</span>
+                  </div>
+                  <div class="message message-user">
+                    <span>You</span>
+                    <p>Is Redis a database?</p>
+                  </div>
+                  <div class="message message-assistant">
+                    <span>Assistant</span>
+                    <p>
+                      Yes. Redis is an in-memory data store that can persist
+                      data, but its durability depends on how it is configured.
+                    </p>
+                  </div>
+                </li>
+
+                <li
+                  class="conversation-turn conversation-turn-full"
+                  data-format="full"
+                >
+                  <div class="turn-meta">
+                    <span class="turn-number">02</span>
+                    <span class="format-badge">Full</span>
+                    <span class="turn-trigger">More to consider</span>
+                  </div>
+                  <div class="message message-user">
+                    <span>You</span>
+                    <p>
+                      We process card payments. Should Redis be our sole source
+                      of truth for payment state?
+                    </p>
+                  </div>
+                  <div class="message message-assistant full-response">
+                    <span>Assistant</span>
+                    <section>
+                      <h4>At a glance</h4>
+                      <p>
+                        No. Keep canonical payment state in transactional
+                        storage with tested recovery, and use Redis only for
+                        roles where data loss is recoverable.
+                      </p>
+                    </section>
+                    <section>
+                      <h4>In context</h4>
+                      <p>
+                        Payment updates often span status, money movement,
+                        idempotency, and audit history. A transactional database
+                        can commit related changes together; explicit transition
+                        records preserve what happened and when.
+                      </p>
+                    </section>
+                    <section>
+                      <h4>At depth</h4>
+                      <p>
+                        Redis can still accelerate reads, coordinate short-lived
+                        work, and hold idempotency keys. Design cache loss as
+                        recoverable, bound lock lifetimes, and test replay,
+                        failover, stale reads, and delayed webhooks before
+                        production use.
+                      </p>
+                    </section>
+                  </div>
+                </li>
+
+                <li class="conversation-turn" data-format="focused">
+                  <div class="turn-meta">
+                    <span class="turn-number">03</span>
+                    <span class="format-badge">Focused</span>
+                    <span class="turn-trigger">Follow-up</span>
+                  </div>
+                  <div class="message message-user">
+                    <span>You</span>
+                    <p>
+                      Our provider retries webhooks for up to 72 hours, and we
+                      require a 24-hour buffer. What TTL should the idempotency
+                      keys use?
+                    </p>
+                  </div>
+                  <div class="message message-assistant">
+                    <span>Assistant</span>
+                    <p>
+                      Use a 96-hour TTL. That covers the 72-hour retry window
+                      plus the required 24-hour buffer.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </section>
+
+            <section
+              class="perspective-panel"
+              id="perspective-crypto-broker"
+              aria-labelledby="perspective-heading-crypto-broker"
+            >
+              <header class="perspective-panel-header">
+                <p>Crypto broker</p>
+                <h3 id="perspective-heading-crypto-broker">
+                  Controlling execution risk
+                </h3>
+              </header>
+              <ol
+                class="conversation"
+                aria-label="Crypto broker Focused, Full, Focused example"
+              >
+                <li class="conversation-turn" data-format="focused">
+                  <div class="turn-meta">
+                    <span class="turn-number">01</span>
+                    <span class="format-badge">Focused</span>
+                    <span class="turn-trigger">Quick question</span>
+                  </div>
+                  <div class="message message-user">
+                    <span>You</span>
+                    <p>What does slippage mean in a trade?</p>
+                  </div>
+                  <div class="message message-assistant">
+                    <span>Assistant</span>
+                    <p>
+                      Slippage is the difference between the expected execution
+                      price and the average price actually received. It usually
+                      grows when an order is large relative to available
+                      liquidity.
+                    </p>
+                  </div>
+                </li>
+
+                <li
+                  class="conversation-turn conversation-turn-full"
+                  data-format="full"
+                >
+                  <div class="turn-meta">
+                    <span class="turn-number">02</span>
+                    <span class="format-badge">Full</span>
+                    <span class="turn-trigger">More to consider</span>
+                  </div>
+                  <div class="message message-user">
+                    <span>You</span>
+                    <p>
+                      A client wants to buy $750,000 of a thinly traded token.
+                      Only $220,000 is offered within 1% of the current price.
+                      Should I send one market order?
+                    </p>
+                  </div>
+                  <div class="message message-assistant full-response">
+                    <span>Assistant</span>
+                    <section>
+                      <h4>At a glance</h4>
+                      <p>
+                        No. The order is more than three times the visible
+                        depth, and a market order leaves price impact uncapped.
+                        Use an approved execution plan with a hard slippage
+                        limit.
+                      </p>
+                    </section>
+                    <section>
+                      <h4>In context</h4>
+                      <p>
+                        The top quote represents only the next fill, not the
+                        average for the whole order. Consuming the book can move
+                        later fills sharply, while fragmented venues, fees, and
+                        latency can widen the realized cost.
+                      </p>
+                    </section>
+                    <section>
+                      <h4>At depth</h4>
+                      <p>
+                        Confirm the client mandate and venue limits, then
+                        compare staged limit orders, approved liquidity
+                        providers, and venue splitting. Define the benchmark,
+                        time window, cancellation rule, and post-trade review
+                        before routing.
+                      </p>
+                    </section>
+                  </div>
+                </li>
+
+                <li class="conversation-turn" data-format="focused">
+                  <div class="turn-meta">
+                    <span class="turn-number">03</span>
+                    <span class="format-badge">Focused</span>
+                    <span class="turn-trigger">Follow-up</span>
+                  </div>
+                  <div class="message message-user">
+                    <span>You</span>
+                    <p>
+                      The client allows 60 basis points. Expected impact is 42
+                      bps and fees are 8 bps. Are we inside the limit?
+                    </p>
+                  </div>
+                  <div class="message message-assistant">
+                    <span>Assistant</span>
+                    <p>
+                      Yes—50 bps total, leaving 10 bps of headroom. That assumes
+                      both estimates use the same notional and no other
+                      execution costs apply.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </section>
+          </div>
+          <p class="example-note">
+            These conversations are written examples, not live AI output. The
+            broker scenario is educational, not investment or execution advice.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="section shell"
+        id="how-it-works"
+        aria-labelledby="method-title"
+      >
+        <div class="section-intro">
+          <p class="section-kicker">How it works</p>
+          <h2 id="method-title">
+            Not a three-section template for every answer.
+          </h2>
+          <p>
+            Most questions need a focused answer. Use three views only when the
+            answer, reasoning, and practical detail each add something useful.
+          </p>
+        </div>
+
+        <div class="format-guide">
+          <article>
+            <p class="format-name">Focused</p>
+            <h3>A direct, complete answer.</h3>
+            <p>
+              For quick facts, follow-ups, and decisions that can be explained
+              simply. Just the answer and the context you need to use it.
+            </p>
+          </article>
+          <article>
+            <p class="format-name">Full</p>
+            <h3>Three views, each worth reading.</h3>
+            <ol>
+              <li>
+                <strong>At a glance</strong> — the answer and any caveat that
+                changes what it means for you.
+              </li>
+              <li>
+                <strong>In context</strong> — why it makes sense, what matters,
+                and what to do next.
+              </li>
+              <li>
+                <strong>At depth</strong> — evidence, alternatives, or practical
+                details when you want to dig in.
+              </li>
+            </ol>
+          </article>
+        </div>
+
+        <p class="behavior-note">
+          The skill guides your assistant's responses. It can't guarantee
+          activation, accuracy, or consistency across chats. Live-app behavior
+          hasn't been verified.
+        </p>
+      </section>
+
+      <section
+        class="section install-section"
+        id="install"
+        aria-labelledby="install-title"
+      >
+        <div class="shell">
+          <div class="section-intro">
+            <p class="section-kicker">Install</p>
+            <h2 id="install-title">Your assistant. A clearer way to answer.</h2>
+            <p>
+              Choose your app, follow its setup steps, then try a question you
+              care about. Downloads are package 0.5.1; directory listings update
+              separately.
+            </p>
+          </div>
+
+          <section class="install-group" aria-labelledby="chat-apps-title">
+            <div class="group-heading">
+              <p>01</p>
+              <h3 id="chat-apps-title">Chat apps</h3>
+            </div>
+            <div class="platform-grid">
+              <article
+                class="platform-card"
+                data-artifact-id="chatgpt-plugin"
+                data-artifact-version="0.5.1"
+              >
+                <header>
+                  <span class="platform-mark" aria-hidden="true">
+                    <img
+                      src="./assets/platforms/openai.svg"
+                      alt=""
+                      width="26"
+                      height="26"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
+                  <span class="platform-type">Package 0.5.1</span>
+                </header>
+                <h4>ChatGPT</h4>
+                <p>
+                  Open the published plugin listing in ChatGPT. The listing may
+                  be an older approved release; the ZIP is a separate download.
+                </p>
+                <details class="install-details">
+                  <summary>
+                    Setup &amp; availability <span aria-hidden="true">+</span>
+                  </summary>
+                  <ol class="install-steps">
+                    <li>Open the plugin listing using the button below.</li>
+                    <li>
+                      If your account supports plugins, follow the listing’s
+                      installation flow.
+                    </li>
+                    <li>
+                      Start a new chat with the plugin enabled and try a prompt
+                      below.
+                    </li>
+                  </ol>
+                  <p class="install-check">
+                    <strong>Confirm:</strong> Check the installed version in
+                    ChatGPT. Access depends on your account; downloading a ZIP
+                    does not install it.
+                  </p>
+                </details>
+                <div class="platform-actions">
+                  <a
+                    class="platform-download"
+                    href="https://chatgpt.com/plugins/plugins_6a82efdddbb48191b2785354515e1be2"
+                  >
+                    Open in ChatGPT <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    class="platform-guide"
+                    href="./downloads/progressive-clarity-openai-plugin-0.5.1.zip"
+                    download
+                  >
+                    Download ZIP <span aria-hidden="true">↓</span>
+                  </a>
+                </div>
+              </article>
+
+              <article
+                class="platform-card"
+                data-artifact-id="claude-free-skill"
+                data-artifact-version="0.5.1"
+              >
+                <header>
+                  <span class="platform-mark" aria-hidden="true">
+                    <img
+                      src="./assets/platforms/claude.svg"
+                      alt=""
+                      width="26"
+                      height="26"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
+                  <span class="platform-type">Package 0.5.1</span>
+                </header>
+                <h4>Claude.ai</h4>
+                <p>Add Progressive Clarity as a custom Skill in Claude.</p>
+                <details class="install-details">
+                  <summary>
+                    Setup steps <span aria-hidden="true">+</span>
+                  </summary>
+                  <ol class="install-steps">
+                    <li>Download the Claude.ai Skill.</li>
+                    <li>
+                      Enable code execution, then open Customize → Skills.
+                    </li>
+                    <li>Choose Add, upload the ZIP, and enable the Skill.</li>
+                  </ol>
+                  <p class="install-check">
+                    <strong>Confirm:</strong> It is enabled in Customize →
+                    Skills, then try a prompt below.
+                  </p>
+                </details>
+                <div class="platform-actions">
+                  <a
+                    class="platform-download"
+                    href="./downloads/progressive-clarity-claude-ai-skill-0.5.1.zip"
+                    download
+                  >
+                    Download for Claude.ai <span aria-hidden="true">↓</span>
+                  </a>
+                  <a
+                    class="platform-guide"
+                    href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+                  >
+                    Anthropic guide <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="install-group" aria-labelledby="coding-tools-title">
+            <div class="group-heading">
+              <p>02</p>
+              <h3 id="coding-tools-title">Coding tools</h3>
+            </div>
+            <div class="platform-grid">
+              <article
+                class="platform-card"
+                data-artifact-id="claude-plugin"
+                data-artifact-version="0.5.1"
+              >
+                <header>
+                  <span class="platform-mark" aria-hidden="true">
+                    <img
+                      src="./assets/platforms/claude.svg"
+                      alt=""
+                      width="26"
+                      height="26"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
+                  <span class="platform-type">Available 0.5.1</span>
+                </header>
+                <h4>Claude Code</h4>
+                <p>
+                  Install from the project’s repository marketplace, then invoke
+                  the skill in a Claude Code session.
+                </p>
+                <details class="install-details">
+                  <summary>
+                    Setup commands <span aria-hidden="true">+</span>
+                  </summary>
+                  <ol class="install-steps">
+                    <li>Run these commands in a terminal:</li>
+                  </ol>
+                  <pre
+                    class="install-command"
+                    id="claude-install-command"
+                  ><code>claude plugin marketplace add firaskafri/progressive-clarity
+claude plugin install progressive-clarity@firas-kafri-plugins</code></pre>
+                  <button
+                    class="copy-button"
+                    type="button"
+                    data-copy-target="claude-install-command"
+                  >
+                    Copy commands
+                  </button>
+                  <ol class="install-steps install-steps-continued" start="2">
+                    <li>Start a new Claude Code session.</li>
+                    <li>
+                      Run <code>/progressive-clarity</code> and ask a question.
+                    </li>
+                  </ol>
+                  <p class="install-check">
+                    <strong>Confirm:</strong> <code>claude plugin list</code>
+                    reports version 0.5.1.
+                  </p>
+                </details>
+                <div class="platform-actions">
+                  <a
+                    class="platform-download"
+                    href="https://github.com/firaskafri/progressive-clarity"
+                  >
+                    View on GitHub <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    class="platform-guide"
+                    href="./downloads/progressive-clarity-claude-plugin-0.5.1.zip"
+                    download
+                  >
+                    Download ZIP <span aria-hidden="true">↓</span>
+                  </a>
+                </div>
+              </article>
+
+              <article
+                class="platform-card"
+                data-artifact-id="cursor-skill"
+                data-artifact-version="0.5.1"
+              >
+                <header>
+                  <span class="platform-mark" aria-hidden="true">
+                    <img
+                      src="./assets/platforms/cursor.svg"
+                      alt=""
+                      width="26"
+                      height="26"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
+                  <span class="platform-type">Package 0.5.1</span>
+                </header>
+                <h4>Cursor</h4>
+                <p>Add the skill to one project or use it across projects.</p>
+                <details class="install-details">
+                  <summary>
+                    Setup steps <span aria-hidden="true">+</span>
+                  </summary>
+                  <ol class="install-steps">
+                    <li>Download and extract the Cursor Skill.</li>
+                    <li>
+                      For this project, put the
+                      <code>progressive-clarity</code> folder in
+                      <code>.cursor/skills/</code>.
+                    </li>
+                  </ol>
+                  <p class="install-alternative">
+                    For all projects, use <code>~/.cursor/skills/</code>. Shared
+                    agent locations <code>.agents/skills/</code> and
+                    <code>~/.agents/skills/</code> are alternatives—not
+                    additional steps.
+                  </p>
+                  <ol class="install-steps install-steps-continued" start="3">
+                    <li>
+                      Open Cursor in that project and start a new Agent chat.
+                    </li>
+                  </ol>
+                  <p class="install-check">
+                    <strong>Confirm:</strong> Type <code>/</code>, search for
+                    Progressive Clarity, and select it for one message.
+                  </p>
+                </details>
+                <div class="platform-actions">
+                  <a
+                    class="platform-download"
+                    href="./downloads/progressive-clarity-agent-skill-0.5.1.zip"
+                    download
+                  >
+                    Download for Cursor <span aria-hidden="true">↓</span>
+                  </a>
+                  <a
+                    class="platform-guide"
+                    href="https://cursor.com/docs/skills"
+                  >
+                    Cursor guide <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <p class="platform-note">
+            Platform names and marks belong to their respective owners.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="section quick-start shell"
+        id="quick-start"
+        aria-labelledby="quick-start-title"
+      >
+        <div class="section-intro">
+          <p class="section-kicker">Your first chat</p>
+          <h2 id="quick-start-title">Try it. Then ask a follow-up.</h2>
+          <p>
+            Use these in your assistant after setup. Look for the answer up
+            front, genuinely new detail, and no unnecessary recap.
+          </p>
+        </div>
+
+        <div class="prompt-grid">
+          <article class="prompt-card">
+            <header>
+              <span>Suggested: Focused</span>
+              <strong>A quick question</strong>
+            </header>
+            <pre
+              id="focused-prompt"
+            ><code>Is cloud photo sync the same as a backup?</code></pre>
+            <button
+              class="copy-button"
+              type="button"
+              data-copy-target="focused-prompt"
+            >
+              Copy quick question
+            </button>
+          </article>
+          <article class="prompt-card prompt-card-full">
+            <header>
+              <span>Suggested: Full</span>
+              <strong>A bigger decision</strong>
+            </header>
+            <pre
+              id="full-prompt"
+            ><code>My cloud library holds years of family photos. Should it be the only copy? Recommend a backup setup I can rely on.</code></pre>
+            <button
+              class="copy-button"
+              type="button"
+              data-copy-target="full-prompt"
+            >
+              Copy planning question
+            </button>
+          </article>
+        </div>
+
+        <div class="request-options">
+          <h3>Have a preference? Just ask.</h3>
+          <ul>
+            <li><code>Keep it brief.</code></li>
+            <li><code>No headings.</code></li>
+            <li><code>Answer in Focused format.</code></li>
+            <li><code>Use Full format with all three views.</code></li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="section examples-section"
+        id="examples"
+        aria-labelledby="examples-title"
+      >
+        <div class="shell">
+          <div class="section-intro">
+            <p class="section-kicker">More examples</p>
+            <h2 id="examples-title">Clear answers start with good judgment.</h2>
+            <p>
+              Ask when a key detail is missing. Correct mistakes plainly.
+              Respect the format you asked for.
+            </p>
+          </div>
+
+          <div class="example-gallery">
+            <details class="example-item" data-example="missing-input">
+              <summary>
+                <span class="example-index">01</span>
+                <span>
+                  <small>Missing detail · Clarification</small>
+                  <strong>Ask instead of guessing</strong>
+                </span>
+                <span class="summary-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="example-content">
+                <div class="example-prompt">
+                  <span>Prompt</span>
+                  <p>
+                    We have $420,000 in cash. How many months of runway do we
+                    have?
+                  </p>
+                </div>
+                <div class="example-response">
+                  <span>Response</span>
+                  <p>
+                    What's your average monthly net burn—the cash you spend
+                    minus the cash you bring in?
+                  </p>
+                </div>
+                <p class="format-reason">
+                  <strong>Why ask:</strong> Runway depends on monthly net burn.
+                  Ask for the missing number rather than guess.
+                </p>
+              </div>
+            </details>
+
+            <details class="example-item" data-example="material-correction">
+              <summary>
+                <span class="example-index">02</span>
+                <span>
+                  <small>Changed recommendation · Full</small>
+                  <strong>Own the mistake and update the advice</strong>
+                </span>
+                <span class="summary-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="example-content">
+                <div class="example-prompt">
+                  <span>Prompt</span>
+                  <p>
+                    Earlier you said the data migration was reversible. The
+                    vendor documentation confirms rollback is unavailable after
+                    conversion starts. Update your recommendation.
+                  </p>
+                </div>
+                <div class="example-response full-response compact-full">
+                  <span>Response</span>
+                  <section>
+                    <h3>At a glance</h3>
+                    <p>
+                      I was wrong: this migration cannot be rolled back once
+                      conversion starts. Pause until you've tested recovery and
+                      the cutover is approved.
+                    </p>
+                  </section>
+                  <section>
+                    <h3>In context</h3>
+                    <p>
+                      The earlier plan relied on undoing the migration if
+                      something went wrong. Since that's not possible, verify
+                      the backup and test restoring it before production.
+                    </p>
+                  </section>
+                  <section>
+                    <h3>At depth</h3>
+                    <p>
+                      Document the point of no return, who approves the cutover,
+                      and what would stop it before conversion. Define the
+                      checks to run afterward, and keep the source system
+                      read-only until validation is complete.
+                    </p>
+                  </section>
+                </div>
+                <p class="format-reason">
+                  <strong>Why Full:</strong> The advice has changed, and the
+                  reasons and recovery steps need explaining. Simpler
+                  corrections can stay brief.
+                </p>
+              </div>
+            </details>
+
+            <details class="example-item" data-example="requested-shape">
+              <summary>
+                <span class="example-index">03</span>
+                <span>
+                  <small>Your format · Focused</small>
+                  <strong>Follow your lead</strong>
+                </span>
+                <span class="summary-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="example-content">
+                <div class="example-prompt">
+                  <span>Prompt</span>
+                  <p>
+                    No headings. In two sentences, explain why passkeys resist
+                    phishing better than passwords.
+                  </p>
+                </div>
+                <div class="example-response">
+                  <span>Response</span>
+                  <p>
+                    Passkeys are tied to the legitimate site, so a fake login
+                    page cannot trick you into sending it a reusable secret.
+                    They also remove passwords that can be copied, guessed, or
+                    reused after a breach.
+                  </p>
+                </div>
+                <p class="format-reason">
+                  <strong>Why Focused:</strong> You asked for two sentences and
+                  no headings. The answer follows that request.
+                </p>
+              </div>
+            </details>
+          </div>
+          <p class="example-note">
+            These are written examples, not live AI output.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="section shell"
+        id="principles"
+        aria-labelledby="principles-title"
+      >
+        <div class="section-intro">
+          <p class="section-kicker">Principles</p>
+          <h2 id="principles-title">
+            What the skill asks your assistant to do.
+          </h2>
+        </div>
+        <details class="principles-details">
+          <summary>
+            Read the six writing principles <span aria-hidden="true">+</span>
+          </summary>
+          <ol class="principle-grid">
+            <li>
+              <span>01</span>
+              <h3>Make every word count</h3>
+              <p>
+                Use as much detail as the question needs, even when the answer
+                is short.
+              </p>
+            </li>
+            <li>
+              <span>02</span>
+              <h3>Add something new</h3>
+              <p>
+                Each section should help you understand more, not repeat the
+                last one.
+              </p>
+            </li>
+            <li>
+              <span>03</span>
+              <h3>Ask what matters</h3>
+              <p>
+                Ask for missing details that would actually change the answer.
+              </p>
+            </li>
+            <li>
+              <span>04</span>
+              <h3>Show the assumptions</h3>
+              <p>
+                Keep assumptions beside the advice, especially when numbers are
+                involved.
+              </p>
+            </li>
+            <li>
+              <span>05</span>
+              <h3>Fix mistakes plainly</h3>
+              <p>
+                Say what was wrong, what's right, and what changes because of
+                it.
+              </p>
+            </li>
+            <li>
+              <span>06</span>
+              <h3>Keep the work usable</h3>
+              <p>
+                Let code be code, stories be stories, and step-by-step guides
+                stay complete.
+              </p>
+            </li>
+          </ol>
+        </details>
+      </section>
+
+      <section class="closing shell" aria-labelledby="closing-title">
+        <div>
+          <p class="section-kicker">Ready to try it?</p>
+          <h2 id="closing-title">Less digging.<br />More understanding.</h2>
+          <p>
+            Keep using your assistant. Give it a clearer set of instructions for
+            the way it answers.
+          </p>
+        </div>
+        <div class="closing-actions">
+          <a class="button button-primary" href="#install">
+            Get started <span aria-hidden="true">↑</span>
+          </a>
+          <a class="button button-secondary" href="#examples">
+            Browse examples <span aria-hidden="true">↑</span>
+          </a>
+          <a
+            class="text-link"
+            href="https://github.com/firaskafri/progressive-clarity"
+          >
+            View on GitHub <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            class="text-link"
+            href="https://github.com/firaskafri/progressive-clarity/blob/main/SPEC.md"
+          >
+            Read the specification <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div>
+          <strong>Progressive Clarity</strong>
+          <p>
+            By
+            <a rel="author" href="/">Firas Kafri</a>.
+          </p>
+        </div>
+        <p class="license-note">
+          Method and documentation:
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+          Skill and tooling:
+          <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>.
+          <br />
+          <a href="/progressive-clarity/privacy/">Privacy</a>
+          ·
+          <a href="/progressive-clarity/terms/">Terms</a>
+          ·
+          <a href="/contact/">Support</a>
+        </p>
+        <a href="#main-content">
+          Back to top <span aria-hidden="true">↑</span>
+        </a>
+        <div class="resource-links" aria-label="Machine-readable resources">
+          <a href="./index.md">Markdown page</a>
+          <a href="./llms.txt">Agent resource index</a>
+          <a href="./downloads/artifacts-v2.json">Download metadata</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,523 @@
+{
+  "schema_version": "2.0.0",
+  "protocol_version": "0.5",
+  "current_package_version": "0.5.1",
+  "source_repository": "https://github.com/firaskafri/progressive-clarity",
+  "releases": [
+    {
+      "version": "0.3.1",
+      "release_status": "legacy-unpinned",
+      "source_ref": null,
+      "source_revision": null,
+      "release_date": null,
+      "artifacts": [
+        {
+          "id": "chatgpt-plugin",
+          "filename": "progressive-clarity-openai-plugin-0.3.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.3.1.zip",
+          "version": "0.3.1",
+          "description": "ChatGPT skills-only plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "a128a0e0ea57f8afa1d49a2fecd8c49f343dc54214d4687d1afec55b435b171d",
+          "bytes": 20627
+        },
+        {
+          "id": "claude-free-skill",
+          "filename": "progressive-clarity-claude-ai-skill-0.3.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.3.1.zip",
+          "version": "0.3.1",
+          "description": "Claude.ai custom Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "aa74c7ccdbc365568af02e6ff527c6bed58ec500ff320945954a11b8d31baab3",
+          "bytes": 17858
+        },
+        {
+          "id": "claude-plugin",
+          "filename": "progressive-clarity-claude-plugin-0.3.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.3.1.zip",
+          "version": "0.3.1",
+          "description": "Claude Code plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "0049fbc8058b75c007036875826676b14b0654ef5192493a3ab6ed68d31c2319",
+          "bytes": 19073
+        },
+        {
+          "id": "cursor-skill",
+          "filename": "progressive-clarity-agent-skill-0.3.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.3.1.zip",
+          "version": "0.3.1",
+          "description": "Portable Cursor and Agent Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "37f67d62a030f8b86e01a71b933809405ac4166cbb703e4ccf1c3db2f7eba272",
+          "bytes": 18280
+        }
+      ]
+    },
+    {
+      "version": "0.3.2",
+      "release_status": "unpublished",
+      "source_ref": null,
+      "source_revision": null,
+      "release_date": null,
+      "artifacts": [
+        {
+          "id": "chatgpt-plugin",
+          "filename": "progressive-clarity-openai-plugin-0.3.2.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.3.2.zip",
+          "version": "0.3.2",
+          "description": "ChatGPT skills-only plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "e0d2ed39a6ad06f64c99c163827f882614a7cb30e721414b16b46417d0526887",
+          "bytes": 21432
+        },
+        {
+          "id": "claude-free-skill",
+          "filename": "progressive-clarity-claude-ai-skill-0.3.2.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.3.2.zip",
+          "version": "0.3.2",
+          "description": "Claude.ai custom Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "2ad59a7a69b4bf848fb6f5644544af8d862549434e501a54e1677165f53f5c4a",
+          "bytes": 18663
+        },
+        {
+          "id": "claude-plugin",
+          "filename": "progressive-clarity-claude-plugin-0.3.2.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.3.2.zip",
+          "version": "0.3.2",
+          "description": "Claude Code plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "6c18eb2f7e91bc07b0348bb99e21168a1249aa50c23bc219830f9809e54b681a",
+          "bytes": 19865
+        },
+        {
+          "id": "cursor-skill",
+          "filename": "progressive-clarity-agent-skill-0.3.2.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.3.2.zip",
+          "version": "0.3.2",
+          "description": "Portable Cursor and Agent Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "fbb3751bf3ec607ca62cb6c89811c8a2ceb7fb2ecf23720cdee10ea31090c529",
+          "bytes": 19085
+        }
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "release_status": "unpublished",
+      "source_ref": null,
+      "source_revision": null,
+      "release_date": null,
+      "artifacts": [
+        {
+          "id": "chatgpt-plugin",
+          "filename": "progressive-clarity-openai-plugin-0.4.0.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.4.0.zip",
+          "version": "0.4.0",
+          "description": "ChatGPT skills-only plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "22337960b06642a33725d43ba45b033a71005c6ce758ae62704efafe49a66211",
+          "bytes": 23480
+        },
+        {
+          "id": "claude-free-skill",
+          "filename": "progressive-clarity-claude-ai-skill-0.4.0.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.4.0.zip",
+          "version": "0.4.0",
+          "description": "Claude.ai custom Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "868631fad5cd203f27e409ea56f8d6458a57efadc777eaa941dc9ec9ec2cb9b5",
+          "bytes": 20642
+        },
+        {
+          "id": "claude-plugin",
+          "filename": "progressive-clarity-claude-plugin-0.4.0.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.4.0.zip",
+          "version": "0.4.0",
+          "description": "Claude Code plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "862b4b6481f60c112a57a06afed156adffde866a88b34d208c1703336e3de1d6",
+          "bytes": 21867
+        },
+        {
+          "id": "cursor-skill",
+          "filename": "progressive-clarity-agent-skill-0.4.0.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.4.0.zip",
+          "version": "0.4.0",
+          "description": "Portable Cursor and Agent Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "50466471f195d88c8e7c33ccb137849f5edc9b9cd3552c4a3b2c9107f1ff8f7f",
+          "bytes": 21127
+        }
+      ]
+    },
+    {
+      "version": "0.4.1",
+      "release_status": "unpublished",
+      "source_ref": null,
+      "source_revision": null,
+      "release_date": null,
+      "artifacts": [
+        {
+          "id": "chatgpt-plugin",
+          "filename": "progressive-clarity-openai-plugin-0.4.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.4.1.zip",
+          "version": "0.4.1",
+          "description": "ChatGPT skills-only plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "b2bf306a6591963ff3a06ee9e507162402c80b5fe9f8829a126204df3cd97323",
+          "bytes": 23722
+        },
+        {
+          "id": "claude-free-skill",
+          "filename": "progressive-clarity-claude-ai-skill-0.4.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.4.1.zip",
+          "version": "0.4.1",
+          "description": "Claude.ai custom Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "ca9a25433d8600d1bd0f55e8b8fa2b63c0b75ec82015e71659d386fb3ec94478",
+          "bytes": 20884
+        },
+        {
+          "id": "claude-plugin",
+          "filename": "progressive-clarity-claude-plugin-0.4.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.4.1.zip",
+          "version": "0.4.1",
+          "description": "Claude Code plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "1340829081f7ed8a59cab8ed37e4fab509c89f48c104b5e7ce29fbbb07e4418d",
+          "bytes": 22109
+        },
+        {
+          "id": "cursor-skill",
+          "filename": "progressive-clarity-agent-skill-0.4.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.4.1.zip",
+          "version": "0.4.1",
+          "description": "Portable Cursor and Agent Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "a1a95c169f34341bcc605ce2196573d3b9ae8de269bc4b6e4a68ab0fb85a20c2",
+          "bytes": 21369
+        }
+      ]
+    },
+    {
+      "version": "0.4.2",
+      "release_status": "unpublished",
+      "source_ref": null,
+      "source_revision": null,
+      "release_date": null,
+      "artifacts": [
+        {
+          "id": "chatgpt-plugin",
+          "filename": "progressive-clarity-openai-plugin-0.4.2.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.4.2.zip",
+          "version": "0.4.2",
+          "description": "ChatGPT skills-only plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "ba7e6c2e97ab3dc01ac81c9d2695ad5e504574de2b8bf50bbf7dc2c69d1251df",
+          "bytes": 25277
+        },
+        {
+          "id": "claude-free-skill",
+          "filename": "progressive-clarity-claude-ai-skill-0.4.2.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.4.2.zip",
+          "version": "0.4.2",
+          "description": "Claude.ai custom Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "e051684925d205a8436c14979104ba95bacba1c1d39183ffde4b72843c3f2c9a",
+          "bytes": 22439
+        },
+        {
+          "id": "claude-plugin",
+          "filename": "progressive-clarity-claude-plugin-0.4.2.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.4.2.zip",
+          "version": "0.4.2",
+          "description": "Claude Code plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "a4d0bb9dca2c6e7d1986bd634c8f8b8b1f1b65359cb67dc33877e11c785efbba",
+          "bytes": 23664
+        },
+        {
+          "id": "cursor-skill",
+          "filename": "progressive-clarity-agent-skill-0.4.2.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.4.2.zip",
+          "version": "0.4.2",
+          "description": "Portable Cursor and Agent Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "32b77a7816ada550344ac033047cf25c1b72ec181d2a757a5738d23f6c8536fb",
+          "bytes": 22924
+        }
+      ]
+    },
+    {
+      "version": "0.4.3",
+      "release_status": "unpublished",
+      "source_ref": null,
+      "source_revision": null,
+      "release_date": null,
+      "artifacts": [
+        {
+          "id": "chatgpt-plugin",
+          "filename": "progressive-clarity-openai-plugin-0.4.3.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.4.3.zip",
+          "version": "0.4.3",
+          "description": "ChatGPT skills-only plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "26e3ca4cb687b893ef9adcf94acd8b9625a00e70e60f8853d28cfddb7bf19a54",
+          "bytes": 27402
+        },
+        {
+          "id": "claude-free-skill",
+          "filename": "progressive-clarity-claude-ai-skill-0.4.3.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.4.3.zip",
+          "version": "0.4.3",
+          "description": "Claude.ai custom Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "8f8f697778387a4845ee6d66726aa1cc5c90ce4e0dd63573f5a4923f6368b874",
+          "bytes": 24564
+        },
+        {
+          "id": "claude-plugin",
+          "filename": "progressive-clarity-claude-plugin-0.4.3.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.4.3.zip",
+          "version": "0.4.3",
+          "description": "Claude Code plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "dd71d71f8277188161429a61f5412d3a0e87b4f6b3a29847bb0bb7ce520bfed9",
+          "bytes": 25789
+        },
+        {
+          "id": "cursor-skill",
+          "filename": "progressive-clarity-agent-skill-0.4.3.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.4.3.zip",
+          "version": "0.4.3",
+          "description": "Portable Cursor and Agent Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "9447faf439bedbb7b737fc5c763fcaa4af1d6d772d6bba01f019c3ade0de65a5",
+          "bytes": 25049
+        }
+      ]
+    },
+    {
+      "version": "0.4.4",
+      "release_status": "unpublished",
+      "source_ref": null,
+      "source_revision": null,
+      "release_date": null,
+      "artifacts": [
+        {
+          "id": "chatgpt-plugin",
+          "filename": "progressive-clarity-openai-plugin-0.4.4.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.4.4.zip",
+          "version": "0.4.4",
+          "description": "ChatGPT skills-only plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "a78cef3f5804e4aa9b26c09e2ccabdfb3ed48d43203d44827b85d587a8fe62d9",
+          "bytes": 27388
+        },
+        {
+          "id": "claude-free-skill",
+          "filename": "progressive-clarity-claude-ai-skill-0.4.4.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.4.4.zip",
+          "version": "0.4.4",
+          "description": "Claude.ai custom Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "c5b0b719aadcff059bb26638144c3e760ecaa4c632bf97211dddb41aace8174a",
+          "bytes": 24550
+        },
+        {
+          "id": "claude-plugin",
+          "filename": "progressive-clarity-claude-plugin-0.4.4.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.4.4.zip",
+          "version": "0.4.4",
+          "description": "Claude Code plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "23377548a7f8ac89e711c3751b5045d734af1a4f9241444a018d21f6a0bf6ae6",
+          "bytes": 25775
+        },
+        {
+          "id": "cursor-skill",
+          "filename": "progressive-clarity-agent-skill-0.4.4.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.4.4.zip",
+          "version": "0.4.4",
+          "description": "Portable Cursor and Agent Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "04be4fec0e97895c87f896b5edbc3fb6773295c114d71a90ae5d00a1d780c50a",
+          "bytes": 25035
+        }
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "release_status": "published",
+      "source_ref": "v0.5.0",
+      "source_revision": "f34fbf03ba644f7b86d6c9413504878d4f76762b",
+      "release_date": "2026-09-17",
+      "artifacts": [
+        {
+          "id": "chatgpt-plugin",
+          "filename": "progressive-clarity-openai-plugin-0.5.0.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.5.0.zip",
+          "version": "0.5.0",
+          "description": "ChatGPT skills-only plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "c1acd2e17b1b6fd7d9e5c3ea480117770edf2ea921ad5c589d5d2930ee89cf44",
+          "bytes": 19596
+        },
+        {
+          "id": "claude-free-skill",
+          "filename": "progressive-clarity-claude-ai-skill-0.5.0.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.5.0.zip",
+          "version": "0.5.0",
+          "description": "Claude.ai custom Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "bc2db57bdeda2e44e193bb53bb8bda20e929205cc9ab606adbd91346b540c377",
+          "bytes": 16980
+        },
+        {
+          "id": "claude-plugin",
+          "filename": "progressive-clarity-claude-plugin-0.5.0.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.5.0.zip",
+          "version": "0.5.0",
+          "description": "Claude Code plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "c66f85b81b2c90e71a4d32599fee50bb84064527889e7e6aa7a3e93eb112ecf9",
+          "bytes": 18008
+        },
+        {
+          "id": "cursor-skill",
+          "filename": "progressive-clarity-agent-skill-0.5.0.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.5.0.zip",
+          "version": "0.5.0",
+          "description": "Portable Cursor and Agent Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "291a6285c2a3e5907831bc9633bb4b917756980cb390ba8166205475f757b8e6",
+          "bytes": 17253
+        }
+      ]
+    },
+    {
+      "version": "0.5.1",
+      "release_status": "published",
+      "source_ref": "v0.5.1",
+      "source_revision": "3e6eb8f1b85e33c4c7386d55584f2666ade9836c",
+      "release_date": "2026-10-22",
+      "artifacts": [
+        {
+          "id": "chatgpt-plugin",
+          "filename": "progressive-clarity-openai-plugin-0.5.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin-0.5.1.zip",
+          "version": "0.5.1",
+          "description": "ChatGPT skills-only plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "80f3058d32523a94f72c47a4539a72d4e158c65c234cf3a96c1f553260d3d4c4",
+          "bytes": 27081
+        },
+        {
+          "id": "claude-free-skill",
+          "filename": "progressive-clarity-claude-ai-skill-0.5.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill-0.5.1.zip",
+          "version": "0.5.1",
+          "description": "Claude.ai custom Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "9c8fbbbec49abde4caa5e23ed768174e173bdab46e69b2fbbb8d4174d88aefed",
+          "bytes": 24361
+        },
+        {
+          "id": "claude-plugin",
+          "filename": "progressive-clarity-claude-plugin-0.5.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin-0.5.1.zip",
+          "version": "0.5.1",
+          "description": "Claude Code plugin package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "3a4efcfc7bb10f8e51856c9ebf97c7cb07f05816bc0f028ccb96fed911576514",
+          "bytes": 25493
+        },
+        {
+          "id": "cursor-skill",
+          "filename": "progressive-clarity-agent-skill-0.5.1.zip",
+          "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-agent-skill-0.5.1.zip",
+          "version": "0.5.1",
+          "description": "Portable Cursor and Agent Skill package",
+          "media_type": "application/zip",
+          "license": "Apache-2.0",
+          "sha256": "61ab659abd9d10070b613ca2f4162fd6458e093ea94a3f0d499f2a7d806ad28b",
+          "bytes": 24738
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "id": "chatgpt-plugin",
+      "filename": "progressive-clarity-openai-plugin.zip",
+      "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-openai-plugin.zip",
+      "target_filename": "progressive-clarity-openai-plugin-0.5.1.zip",
+      "target_version": "0.5.1",
+      "sha256": "80f3058d32523a94f72c47a4539a72d4e158c65c234cf3a96c1f553260d3d4c4",
+      "bytes": 27081
+    },
+    {
+      "id": "claude-free-skill",
+      "filename": "progressive-clarity-claude-ai-skill.zip",
+      "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-ai-skill.zip",
+      "target_filename": "progressive-clarity-claude-ai-skill-0.5.1.zip",
+      "target_version": "0.5.1",
+      "sha256": "9c8fbbbec49abde4caa5e23ed768174e173bdab46e69b2fbbb8d4174d88aefed",
+      "bytes": 24361
+    },
+    {
+      "id": "claude-plugin",
+      "filename": "progressive-clarity-claude-plugin.zip",
+      "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-claude-plugin.zip",
+      "target_filename": "progressive-clarity-claude-plugin-0.5.1.zip",
+      "target_version": "0.5.1",
+      "sha256": "3a4efcfc7bb10f8e51856c9ebf97c7cb07f05816bc0f028ccb96fed911576514",
+      "bytes": 25493
+    },
+    {
+      "id": "cursor-skill",
+      "filename": "progressive-clarity-skill.zip",
+      "url": "https://firaskafri.com/progressive-clarity/downloads/progressive-clarity-skill.zip",
+      "target_filename": "progressive-clarity-agent-skill-0.5.1.zip",
+      "target_version": "0.5.1",
+      "sha256": "61ab659abd9d10070b613ca2f4162fd6458e093ea94a3f0d499f2a7d806ad28b",
+      "bytes": 24738
+    }
+  ]
+}

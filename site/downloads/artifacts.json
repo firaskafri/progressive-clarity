@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "source_repository": "https://github.com/firaskafri/progressive-clarity",
+  "artifacts": [
+    {
+      "id": "chatgpt-plugin",
+      "filename": "progressive-clarity-openai-plugin.zip",
+      "package_filename": "progressive-clarity-openai-plugin-0.5.1.zip",
+      "version": "0.5.1",
+      "sha256": "80f3058d32523a94f72c47a4539a72d4e158c65c234cf3a96c1f553260d3d4c4",
+      "bytes": 27081
+    },
+    {
+      "id": "claude-free-skill",
+      "filename": "progressive-clarity-claude-ai-skill.zip",
+      "package_filename": "progressive-clarity-claude-ai-skill-0.5.1.zip",
+      "version": "0.5.1",
+      "sha256": "9c8fbbbec49abde4caa5e23ed768174e173bdab46e69b2fbbb8d4174d88aefed",
+      "bytes": 24361
+    },
+    {
+      "id": "claude-plugin",
+      "filename": "progressive-clarity-claude-plugin.zip",
+      "package_filename": "progressive-clarity-claude-plugin-0.5.1.zip",
+      "version": "0.5.1",
+      "sha256": "3a4efcfc7bb10f8e51856c9ebf97c7cb07f05816bc0f028ccb96fed911576514",
+      "bytes": 25493
+    },
+    {
+      "id": "cursor-skill",
+      "filename": "progressive-clarity-skill.zip",
+      "package_filename": "progressive-clarity-agent-skill-0.5.1.zip",
+      "version": "0.5.1",
+      "sha256": "61ab659abd9d10070b613ca2f4162fd6458e093ea94a3f0d499f2a7d806ad28b",
+      "bytes": 24738
+    }
+  ]
+}
